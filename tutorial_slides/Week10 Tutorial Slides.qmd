@@ -1,0 +1,143 @@
+---
+title: "Week 10"
+subtitle: "Introduction to Data Science in Health and Social Care HEIN11037"
+author: Dr Brittany Blankinship & Franziska McManus
+format:
+  revealjs: 
+    theme: simple 
+    slide-number: c/t
+    incremental: true
+    embed-resources: true
+    logo: images/logo.png
+    footer: "[Course GitHub Repo](https://github.com/TeachHealthData/Intro-DSHSC-26)"
+    title-slide-attributes:
+     data-background-image: images/MoundChristmas.jpg
+     data-background-opacity: "0.6"
+---
+
+## {#slide1-id data-menu-title="Audio check" background-image="images/audio_check.png" background-size="contain"}
+
+## {#slide2-id data-menu-title="Asking Questions" background-image="images/questions.png" background-size="contain"}
+
+## {#slide3-id data-menu-title="Recording" background-image="images/recording.png" background-size="contain"}
+
+# Week 10 Tutorial 
+
+Introduction to Data Science in Health and Social Care HEIN11037
+
+## Agenda 
+
+* A few reminders
+* Data storytelling exercise 
+* Time to work on your Datathon assignments! 
+
+## How are you feeling today?
+
+On this animal scale 
+
+![](images/Week10_checkin.jpg){fig-align="center"}
+
+# Datathon Projects
+
+## Key Reminders
+
+⚠️ Use of Generative AI tools must be declared 
+
+⚠️ Must use the unfiltered healthcare use dataset (RData File on Learn)
+
+⚠️ Must provide a reference to any approaches or code that go beyond the course material
+
+⚠️ Submission declaration must be completed in order for submissions to be marked - check you have submitted all required files 
+
+
+# Pitch Exercise 
+
+# Pitch Exercise
+* Individual task
+* Small-group / pairs task
+* Option to present to the class
+
+> This activity will help you to refine your datathon topic and develop your presentation skills.
+
+## What is a Pitch?
+
+:::{.column width=60%}
+* Concise presentation of an idea
+* Covers all critical aspects
+* Tailored to the audience
+:::
+
+
+:::{.column width=40%}
+
+![Image by upklyak - Magnific.com](images/elevator.jpg)
+
+:::
+
+## Features of a Good Pitch
+* Credible
+* Customised
+* Conversational
+* Clear
+* Concise
+
+## Task: 1-Minute Pitch
+1. Introduce yourself to your audience
+2. Give a lead statement
+
+## Task: 1-Minute Pitch
+::: {.nonincremental}
+1. Introduce yourself to your audience
+2. Give a lead statement
+
+:::
+
+> Your pitch can be in bullet points or note form (we won't ask you to share your writing). Afterwards, you will get 1 minute to present your pitch to a partner.
+
+
+## Present Your Pitch 📢🙋⏰
+* Speaker
+* Audience Member
+* Facilitator
+
+> 1-minute pitch. 3 minutes of questions. Swap to the next person.
+
+## Welcome Back!
+Share an aspect you found challenging or that surprised you.
+
+## Pitch Improvements
+::: {.column width=60%}
+* **Keywords** - box
+* **Breathing space** - dot or circle
+
+:::
+
+
+::: {.column width=40%}
+
+![Image by juicy-fish - Magnific.com](images/doodles.jpg)
+
+:::
+
+## Quick-Fire Round
+* A second chance to practice your pitch
+* Doesn't need to be perfect
+
+> Not comfortable presenting? Opt out by messaging in the chat.
+
+
+## Datathon Time
+* Work individually (mic and camera off if you prefer)
+* Or collaborate in groups
+
+# Goodbye from the teaching team! 
+
+## It has been wonderful learning together over the past 10 weeks 
+
+This is our final tutorial (but we will see some of you tomorrow for the last drop-in we hope!)
+
+🎁 As a parting gift, [spend 5 minutes to give us feedback about the course using the official feedback form](https://app.onlinesurveys.jisc.ac.uk/s/edinburgh/emspgtsurvey26-27?courseid=HEIN110372026-7SV1FLEX) 🎁
+
+* anonymous
+* the only official way we can know if we are doing a good job, so please let us know, we really like to hear what brought you joy, and what you wish was different!
+
